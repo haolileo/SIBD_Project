@@ -4,6 +4,12 @@ output/
 # 压缩包
 data/*.zip
 
+# 大文件
+data/*.blend
+data/*.blend1
+data/*.hdr
+data/*.glb
+
 # Python缓存
 __pycache__/
 *.pyc
