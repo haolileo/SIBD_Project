@@ -1,0 +1,9 @@
+# 输出数据集
+output/
+
+# 压缩包
+data/*.zip
+
+# Python缓存
+__pycache__/
+*.pyc
